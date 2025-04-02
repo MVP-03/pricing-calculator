@@ -1,0 +1,14 @@
+{
+  "cost": {
+    "cogs_per_unit": 12.50,
+    "monthly_fixed_costs": 45000,
+    "target_margin_pct": 0.65
+  },
+  "value": {
+    "annual_value_delivered_usd": 180000,
+    "value_capture_rate": 0.15,
+    "competitive_discount": 0.10
+  },
+  "units_per_month": 800,
+  "blend_weight": 0.6
+}
